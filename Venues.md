@@ -1,0 +1,1 @@
+In a sidebar where you see a box "Is Active This Year?" you must choose between Yes or No options. In case you chose Yes the venue will be available to chose from when you create the event. If chosen "No" the venue will be hidden from the selection menu.
